@@ -1,0 +1,611 @@
+<!DOCTYPE html>
+<!--
+  Eclipse Conatia website: https://github.com/eclipse-ee4j/conatia-website
+  Layout after the Eclipse Krazo website and the Eclipse Foundation Jekyll theme
+  (https://github.com/eclipsefdn/jekyll-theme-eclipsefdn), EPL-2.0.
+-->
+<html lang="en-US">
+  <head>
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Eclipse Conatia is an implementation of Jakarta Agentic Artificial Intelligence.">
+
+    <link href="../assets/images/conatia-logo.png" rel="icon" type="image/png"/>
+    <link rel="stylesheet" href="https://www.eclipse.org/eclipse.org-common/themes/solstice/public/stylesheets/quicksilver.min.css?v0.0.211">
+    <link rel="stylesheet" href="../assets/css/style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100;0,300;0,400;0,500;0,700;0,900;1,100;1,300;1,400;1,500;1,700;1,900&display=swap" rel="stylesheet" type="text/css"/>
+    <title>Documentation · Eclipse Conatia</title>
+  <!-- Google Tag Manager -->
+  <script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+  new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+  j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+  'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+  })(window,document,'script','dataLayer','GTM-5WLCZXC');</script>
+  <!-- End Google Tag Manager -->
+  </head>
+  <body>
+<a class=sr-only href=#content>Skip to main content</a>
+<header class="header-wrapper header-default-bg-img" id=header-wrapper>
+  <div class="clearfix toolbar-container-wrapper">
+    <div class=container>
+      <div class="text-right toolbar-row row hidden-print">
+        <div class="col-md-24 row-toolbar-col">
+          <ul class=list-inline>
+            <li><a href=https://accounts.eclipse.org/user/edit data-tab-destination=tab-profile><i class="fa fa-edit fa-fw"></i>Edit my account</a></li>
+            <li><a class="toolbar-link toolbar-manage-cookies dropdown-toggle"><i class="fa fa-wrench"></i>Manage Cookies</a></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class=navbar-wrapper>
+    <div class=container>
+      <div class=row id=header-row>
+        <div class="col-sm-5 col-md-4" id=header-left>
+          <div class=wrapper-logo-default><a title="Eclipse Foundation" href=https://www.eclipse.org><img width=140 class="logo-eclipse-default img-responsive hidden-xs" src=https://www.eclipse.org/eclipse.org-common/themes/solstice/public/images/logo/eclipse-foundation-white-orange.svg alt="Eclipse Foundation"></a></div>
+        </div>
+        <div class="col-sm-19 col-md-20 margin-top-10" id=main-menu-wrapper>
+          <div class="float-right hidden-xs" id=btn-call-for-action>
+            
+            <div id=btn-call-for-action><a href="../downloads/" class="btn btn-huge btn-warning"><i class="fa fa-download"></i>Download</a></div>
+            
+          </div>
+          <div class="navbar float-sm-right yamm" id=main-menu>
+            <div class="navbar-collapse collapse reset float-right" id=navbar-main-menu>
+              <ul class="nav navbar-nav">
+                <li><a href="https://www.eclipse.org/projects/" target="_self">Projects</a></li>
+<li><a href="https://www.eclipse.org/org/workinggroups/" target="_self">Working Groups</a></li>
+<li><a href="https://www.eclipse.org/membership/" target="_self">Members</a></li>
+<li class="dropdown visible-xs">
+  <a href="#" data-toggle="dropdown" class="dropdown-toggle">Community <b class="caret"></b></a>
+  <ul class="dropdown-menu">
+    <li><a href="http://marketplace.eclipse.org">Marketplace</a></li>
+    <li><a href="http://events.eclipse.org">Events</a></li>
+    <li><a href="http://www.planeteclipse.org/">Planet Eclipse</a></li>
+    <li><a href="https://www.eclipse.org/community/eclipse_newsletter/">Newsletter</a></li>
+    <li><a href="https://www.youtube.com/user/EclipseFdn">Videos</a></li>
+    <li><a href="https://blogs.eclipse.org">Blogs</a></li>
+  </ul>
+</li>
+<li class="dropdown visible-xs">
+  <a href="#" data-toggle="dropdown" class="dropdown-toggle">Participate <b class="caret"></b></a>
+  <ul class="dropdown-menu">
+    <li><a href="https://bugs.eclipse.org/bugs/">Report a Bug</a></li>
+    <li><a href="https://www.eclipse.org/forums/">Forums</a></li>
+    <li><a href="https://www.eclipse.org/mail/">Mailing Lists</a></li>
+    <li><a href="https://wiki.eclipse.org/">Wiki</a></li>
+    <li><a href="https://wiki.eclipse.org/IRC">IRC</a></li>
+    <li><a href="https://www.eclipse.org/org/research/">Research</a></li>
+  </ul>
+</li>
+<li class="dropdown visible-xs">
+  <a href="#" data-toggle="dropdown" class="dropdown-toggle">Eclipse IDE <b class="caret"></b></a>
+  <ul class="dropdown-menu">
+    <li><a href="https://www.eclipse.org/downloads">Download</a></li>
+    <li><a href="https://www.eclipse.org/eclipseide">Learn More</a></li>
+    <li><a href="https://help.eclipse.org">Documentation</a></li>
+    <li><a href="https://www.eclipse.org/getting_started">Getting Started / Support</a></li>
+    <li><a href="https://www.eclipse.org/contribute/">How to Contribute</a></li>
+    <li><a href="https://www.eclipse.org/ide/">IDE and Tools</a></li>
+    <li><a href="https://www.eclipse.org/forums/index.php/f/89/">Newcomer Forum</a></li>
+  </ul>
+</li>
+
+<!-- More -->
+<li class="dropdown eclipse-more hidden-xs">
+  <a data-toggle="dropdown" class="dropdown-toggle" role="button">More<b class="caret"></b>
+  </a>
+  <ul class="dropdown-menu">
+    <li>
+      <div class="yamm-content">
+        <div class="row">
+          <ul class="col-sm-8 list-unstyled">
+            <li>
+              <p>
+                <strong>Community</strong>
+              </p>
+            </li>
+            <li>
+              <a href="http://marketplace.eclipse.org">Marketplace</a>
+            </li>
+            <li>
+              <a href="http://events.eclipse.org">Events</a>
+            </li>
+            <li>
+              <a href="http://www.planeteclipse.org/">Planet Eclipse</a>
+            </li>
+            <li>
+              <a href="https://www.eclipse.org/community/eclipse_newsletter/">Newsletter</a>
+            </li>
+            <li>
+              <a href="https://www.youtube.com/user/EclipseFdn">Videos</a>
+            </li>
+            <li>
+              <a href="https://blogs.eclipse.org">Blogs</a>
+            </li>
+          </ul>
+          <ul class="col-sm-8 list-unstyled">
+            <li>
+              <p>
+                <strong>Participate</strong>
+              </p>
+            </li>
+            <li>
+              <a href="https://www.eclipse.org/downloads">Download</a>
+            </li>
+            <li>
+              <a href="https://www.eclipse.org/forums/">Forums</a>
+            </li>
+            <li>
+              <a href="https://www.eclipse.org/mail/">Mailing Lists</a>
+            </li>
+            <li>
+              <a href="https://wiki.eclipse.org/">Wiki</a>
+            </li>
+            <li>
+              <a href="https://wiki.eclipse.org/IRC">IRC</a>
+            </li>
+          </ul>
+          <ul class="col-sm-8 list-unstyled">
+            <li>
+              <p>
+                <strong>Eclipse IDE</strong>
+              </p>
+            </li>
+            <li>
+              <a href="https://www.eclipse.org/downloads">Download</a>
+            </li>
+            <li>
+              <a href="https://www.eclipse.org/downloads">Learn more</a>
+            </li>
+            <li>
+              <a href="https://help.eclipse.org">Documentation</a>
+            </li>
+            <li>
+              <a href="https://www.eclipse.org/getting_started">Getting Started / Support</a>
+            </li>
+            <li>
+              <a href="https://www.eclipse.org/contribute/">How to Contribute</a>
+            </li>
+            <li>
+              <a href="https://www.eclipse.org/ide/">IDE and Tools</a>
+            </li>
+            <li>
+              <a href="https://www.eclipse.org/forums/index.php/f/89/">Newcomer Forum</a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </li>
+  </ul>
+</li>
+<li class="dropdown eclipse-more main-menu-search">
+  <a data-toggle="dropdown" class="dropdown-toggle" role="button" aria-label="Open Google Search menu" aria-expanded="false">
+    <i class="fa fa-search"></i>
+    <b class="caret"></b>
+  </a>
+  <ul class="dropdown-menu">
+    <li>
+      <!-- Content container to add padding -->
+      <div class="yamm-content">
+        <div class="row">
+          <div class="col-sm-24">
+            <p>Search</p>
+            <form action="https://www.eclipse.org/home/search" method="get">
+              <div class="form-group">
+                <input class="form-control margin-bottom-10" type="textfield" name="q" placeholder="Search">
+                <input class="btn btn-primary" type="submit" value="Submit">
+              </div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </li>
+  </ul>
+</li>
+
+
+              </ul>
+            </div>
+            <div class=navbar-header>
+              <button type=button class=navbar-toggle data-toggle=collapse data-target=#navbar-main-menu>
+              <span class=sr-only>Toggle navigation</span>
+              <span class=icon-bar></span><span class=icon-bar></span><span class=icon-bar></span><span class=icon-bar></span></button>
+              <div class=wrapper-logo-mobile><a class="navbar-brand visible-xs" title="Eclipse Foundation" href=https://www.eclipse.org><img width=140 class="logo-eclipse-default-mobile img-responsive" src=https://www.eclipse.org/eclipse.org-common/themes/solstice/public/images/logo/eclipse-foundation-white-orange.svg alt="Eclipse Foundation"></a></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="jumbotron featured-jumbotron margin-bottom-0 conatia-band">
+    <div class="container">
+      <p class="conatia-band-title"><a href="../">Eclipse Conatia</a></p>
+      <p class="conatia-band-tagline">Eclipse Conatia is an implementation of Jakarta Agentic Artificial Intelligence.</p>
+    </div>
+  </div>
+</header>
+
+<nav class="conatia-nav hidden-print" aria-label="Eclipse Conatia">
+  <div class="container">
+    <a class="conatia-nav-brand" href="../"><img src="../assets/images/conatia-logo.png" width="24" height="24" alt=""> Conatia</a>
+    <ul class="conatia-nav-links">
+      <li><a href="../">Overview</a></li>
+      <li><a href="../downloads/">Downloads</a></li>
+      <li class="active"><a href="../documentation/">Documentation</a></li>
+      <li><a href="../certifications/">Compatibility</a></li>
+      <li class="conatia-nav-external"><a href="https://github.com/eclipse-ee4j/conatia"><i class="fa fa-github"></i> GitHub</a></li>
+    </ul>
+  </div>
+</nav>
+
+    <main id="content">
+      <div class="container conatia-content">
+<h1 id="documentation">Documentation</h1>
+
+<p class="conatia-lead">The user guide for Eclipse Conatia 1.0.0-SNAPSHOT, an implementation of
+<a href="https://jakarta.ee/specifications/agentic-ai/">Jakarta Agentic Artificial Intelligence 1.0</a>.</p>
+
+<div class="conatia-toc">
+  <strong>Contents</strong>
+  <ol>
+    <li><a href="#overview">Overview</a></li>
+    <li><a href="#writing-an-agent">Writing an agent</a></li>
+    <li><a href="#installing-in-glassfish">Installing in GlassFish</a></li>
+    <li><a href="#choosing-a-model">Choosing a model</a></li>
+    <li><a href="#how-it-works">How it works</a></li>
+    <li><a href="#building-and-testing">Building and testing</a></li>
+  </ol>
+</div>
+
+<h2 id="overview">Overview</h2>
+
+<p>Eclipse Conatia implements Jakarta Agentic AI as a CDI portable extension. It is built entirely on CDI and has no
+runtime dependencies beyond what a Jakarta EE server provides. Eclipse GlassFish 9 is the primary runtime.</p>
+
+<table class="table table-striped">
+  <thead><tr><th>Module</th><th>Purpose</th></tr></thead>
+  <tbody>
+    <tr><td><code>conatia-core</code></td><td>The CDI portable extension, workflow engine, <code>@WorkflowScoped</code> context,
+      <code>LargeLanguageModel</code> facade and model providers. An OSGi bundle for GlassFish's <code>modules/</code> directory.</td></tr>
+    <tr><td><code>conatia-tck</code></td><td>Runs the official Jakarta Agentic AI TCK against GlassFish with Conatia installed.</td></tr>
+  </tbody>
+</table>
+
+<h2 id="writing-an-agent">Writing an agent</h2>
+
+<p>An agent is a class annotated with <code>@Agent</code>. Its <code>@Trigger</code> method names the event that starts
+a workflow, and its phases run in order. A <code>@Decision</code> can stop the workflow; an <code>@Action</code> acts on
+the result. Phase parameters receive the triggering event, the most recent earlier result, the
+<code>LargeLanguageModel</code> and any other CDI bean.</p>
+
+<div class="language-java highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="nd">@Agent</span>
+<span class="kd">public</span> <span class="kd">class</span> <span class="nc">FraudDetectionAgent</span> <span class="o">{</span>
+
+    <span class="nd">@Inject</span>
+    <span class="nc">LargeLanguageModel</span> <span class="n">llm</span><span class="o">;</span>
+
+    <span class="nd">@Trigger</span>
+    <span class="kd">public</span> <span class="kd">void</span> <span class="n">onTransaction</span><span class="o">(</span><span class="nc">BankTransaction</span> <span class="n">transaction</span><span class="o">)</span> <span class="o">{</span><span class="o">}</span>
+
+    <span class="nd">@Decision</span>
+    <span class="kd">public</span> <span class="nc">Result</span> <span class="n">checkFraud</span><span class="o">(</span><span class="nc">BankTransaction</span> <span class="n">transaction</span><span class="o">)</span> <span class="o">{</span>
+        <span class="nc">Fraud</span> <span class="n">fraud</span> <span class="o">=</span> <span class="n">llm</span><span class="o">.</span><span class="n">query</span><span class="o">(</span><span class="s">&quot;Is this transaction fraudulent? {}&quot;</span><span class="o">,</span>
+                                <span class="nc">Fraud</span><span class="o">.</span><span class="kd">class</span><span class="o">,</span> <span class="n">transaction</span><span class="o">)</span><span class="o">;</span>
+        <span class="kd">return</span> <span class="kd">new</span> <span class="nc">Result</span><span class="o">(</span><span class="n">fraud</span><span class="o">.</span><span class="n">suspected</span><span class="o">(</span><span class="o">)</span><span class="o">,</span> <span class="n">fraud</span><span class="o">)</span><span class="o">;</span>
+    <span class="o">}</span>
+
+    <span class="nd">@Action</span>
+    <span class="kd">public</span> <span class="kd">void</span> <span class="n">alert</span><span class="o">(</span><span class="nc">Fraud</span> <span class="n">fraud</span><span class="o">,</span> <span class="nc">BankTransaction</span> <span class="n">transaction</span><span class="o">)</span> <span class="o">{</span> <span class="o">.</span><span class="o">.</span><span class="o">.</span> <span class="o">}</span>
+<span class="o">}</span>
+</code></pre></div></div>
+
+<p>Firing the event runs one workflow:</p>
+
+<div class="language-java highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="c">// anywhere in the application</span>
+<span class="nd">@Inject</span> <span class="nc">Event</span><span class="o">&lt;</span><span class="nc">BankTransaction</span><span class="o">&gt;</span> <span class="n">transactions</span><span class="o">;</span>
+
+<span class="n">transactions</span><span class="o">.</span><span class="n">fire</span><span class="o">(</span><span class="n">transaction</span><span class="o">)</span><span class="o">;</span>   <span class="c">// runs one workflow</span>
+</code></pre></div></div>
+
+<h2 id="installing-in-glassfish">Installing in GlassFish</h2>
+
+<p>Copy two bundles into GlassFish, set one JVM option and restart the server. Conatia goes into
+<code>glassfish/modules</code>, the way GlassFish ships Eclipse Krazo. The API goes into
+<code>glassfish/modules/autostart</code>:</p>
+
+<div class="language-sh highlighter-rouge"><div class="highlight"><pre class="highlight"><code>mvn install
+cp ~/.m2/repository/jakarta/agentic-ai/jakarta.agentic-ai-api/1.0.0-SNAPSHOT/jakarta.agentic-ai-api-1.0.0-SNAPSHOT.jar \
+   $GLASSFISH_HOME/glassfish/modules/autostart/jakarta.agentic-ai-api.jar
+cp conatia-core/target/conatia-core-1.0.0-SNAPSHOT.jar \
+   $GLASSFISH_HOME/glassfish/modules/conatia-core.jar
+$GLASSFISH_HOME/bin/asadmin create-jvm-options -Dfelix.fileinstall.noInitialDelay=true
+$GLASSFISH_HOME/bin/asadmin restart-domain
+</code></pre></div></div>
+
+<p>The API bundle must be resolved before the first application is deployed. GlassFish decides which classes are beans
+from a class model that only sees packages of resolved bundles. If the API bundle isn't resolved yet,
+<code>@Agent</code> and <code>@WorkflowScoped</code> aren't recognised in the first deployment after a restart, so agents
+without a built-in scope such as <code>@ApplicationScoped</code> are silently not discovered.</p>
+
+<ul>
+  <li><strong>The API goes in <code>autostart</code>.</strong> GlassFish resolves bundles in <code>modules</code> lazily,
+    but starts the bundles in <code>autostart</code> when the server starts.</li>
+  <li><strong>The JVM option is needed too.</strong> GlassFish starts the <code>autostart</code> bundles one at a time,
+    in the order the file system lists them, which differs between machines. Felix FileInstall, which is also in
+    <code>autostart</code>, holds a lock through its 5 second initial delay. If ConfigAdmin starts after it, the
+    start-level thread waits for that lock, so on some machines the API bundle is started only about 5 seconds after
+    the server, too late for an application deployed right after startup.
+    <code>felix.fileinstall.noInitialDelay=true</code> makes FileInstall scan at once instead of sleeping with the lock
+    held.</li>
+</ul>
+
+<p>Applications then depend on the API with <code>provided</code> scope:</p>
+
+<div class="language-xml highlighter-rouge"><div class="highlight"><pre class="highlight"><code>&lt;dependency&gt;
+  &lt;groupId&gt;jakarta.agentic-ai&lt;/groupId&gt;
+  &lt;artifactId&gt;jakarta.agentic-ai-api&lt;/artifactId&gt;
+  &lt;version&gt;1.0.0-SNAPSHOT&lt;/version&gt;
+  &lt;scope&gt;provided&lt;/scope&gt;
+&lt;/dependency&gt;
+</code></pre></div></div>
+
+<h2 id="choosing-a-model">Choosing a model</h2>
+
+<p>The <code>LargeLanguageModel</code> facade does everything the specification defines: <code>{}</code> placeholder
+rendering, JSON Binding conversion, exception mapping and per-workflow conversational state. It hands a rendered request
+to an <code>org.eclipse.conatia.spi.ChatModel</code>, which only transports it. The model is chosen on first use:</p>
+
+<ol>
+  <li>A CDI bean of type <code>ChatModel</code> in the application, if there is one.</li>
+  <li>Otherwise the provider named by <code>conatia.llm.provider</code>.</li>
+</ol>
+
+<p>Configuration is read through MicroProfile Config, so it can come from
+<code>META-INF/microprofile-config.properties</code>, system properties or environment variables
+(<code>CONATIA_LLM_PROVIDER</code>, and so on).</p>
+
+
+<table class="table table-striped">
+  <thead>
+    <tr><th>Provider</th><th>Endpoint</th><th>Settings (<code>conatia.llm.*</code>)</th></tr>
+  </thead>
+  <tbody>
+    <tr><td><code>anthropic</code></td><td>Anthropic Messages API, <code>anthropic-version: 2026-10-21</code></td>
+      <td><code>api-key</code> (or <code>ANTHROPIC_API_KEY</code>), <code>model</code> (default <code>claude-opus-5-5</code>),
+        <code>max-tokens</code> (16000), <code>effort</code> (<code>low</code> to <code>max</code>), <code>fallbacks</code>
+        (<code>default</code> or <code>none</code>), <code>system</code>, <code>base-url</code>, <code>timeout</code> (seconds)</td></tr>
+    <tr><td><code>openai</code></td><td>OpenAI Chat Completions</td>
+      <td><code>model</code> (required), <code>api-key</code> (or <code>OPENAI_API_KEY</code>), <code>temperature</code>,
+        <code>max-tokens</code>, <code>system</code>, <code>base-url</code>, <code>timeout</code></td></tr>
+    <tr><td><code>ollama</code></td><td>Ollama's OpenAI-compatible endpoint, default <code>http://localhost:11434/v1</code></td>
+      <td><code>model</code> (required), plus the <code>openai</code> settings</td></tr>
+    <tr><td><code>tck</code></td><td>The deterministic model the TCK requires: echo, <code>[tck:fail]</code> and <code>[tck:history]</code></td>
+      <td>none</td></tr>
+  </tbody>
+</table>
+
+
+<div class="language-properties highlighter-rouge"><div class="highlight"><pre class="highlight"><code># META-INF/microprofile-config.properties
+conatia.llm.provider=anthropic
+conatia.llm.model=claude-opus-5-5
+conatia.llm.system=You review bank transactions for fraud.
+</code></pre></div></div>
+
+<p>With <code>anthropic</code>, refusal fallbacks (<code>"fallbacks": "default"</code>, beta
+<code>server-side-fallback-2026-07-01</code>) are on by default for the models that support them. A refusal that still
+stands surfaces as <code>LLMException</code>. Set <code>conatia.llm.fallbacks=none</code> to turn fallbacks off.</p>
+
+<h3 id="your-own-model">Your own model</h3>
+
+<p>The providers use the Jakarta REST client API and JSON-P provided by the server, so they add no libraries. To use any
+other model or SDK, implement <code>ChatModel</code> as a CDI bean, or implement <code>ChatModelFactory</code> and
+register it with <code>ServiceLoader</code> so that <code>conatia.llm.provider</code> can select it.
+<code>LargeLanguageModel.unwrap</code> returns the <code>ChatModel</code>, or whatever the model's own
+<code>unwrap</code> exposes, such as an SDK client.</p>
+
+<h2 id="how-it-works">How it works</h2>
+
+<ul>
+  <li><strong>Discovery.</strong> <code>@Agent</code> is a stereotype, so agents are discovered in annotated mode. The
+    extension introspects each agent class, including inherited phase methods. It reads the class file to get the real
+    source declaration order and to tell <code>@Action(order = 0)</code> apart from <code>@Action</code>. Every rule
+    the specification makes a deployment error fails deployment: trigger count, outcome count, more than one phase on a
+    method, mixed ordering, scope, general observers on <code>@WorkflowScoped</code> agents, and void return types.</li>
+  <li><strong>Triggering.</strong> The extension removes <code>@Observes</code> from the trigger and registers its own
+    observer for the event type, honouring the parameter's qualifiers, <code>@Priority</code>, transaction phase and
+    <code>@ObservesAsync</code>. Each event starts a workflow on the firing thread.</li>
+  <li><strong>Workflow context.</strong> Each workflow activates its own <code>@WorkflowScoped</code> context, which
+    destroys its instances when the workflow ends, whether it completes, stops at a decision or fails. Workflows nest,
+    so an event fired from a phase can start another agent's workflow.</li>
+  <li><strong>Phases</strong> are invoked on the agent's contextual reference, so interceptors such as
+    <code>@Transactional</code> apply. Parameters resolve in the specification's order: triggering event, most recent
+    earlier result, <code>LargeLanguageModel</code>, the exception (in <code>@OnException</code> methods), then CDI.
+    Parameters with constraints are validated with Jakarta Validation before the call.</li>
+  <li><strong>Errors.</strong> The most specific <code>@OnException</code> method handles a failed phase. If it returns
+    normally, the workflow continues with the next step, also when the failure was a parameter failing validation. If
+    the handler throws, the exception reaches whoever fired the event. Unchecked exceptions are not wrapped.</li>
+</ul>
+
+<h2 id="building-and-testing">Building and testing</h2>
+
+<div class="language-sh highlighter-rouge"><div class="highlight"><pre class="highlight"><code>mvn install                     # core, its tests, and the TCK on GlassFish
+mvn -pl conatia-core test       # in-JVM tests on Weld SE only
+</code></pre></div></div>
+
+<p>The TCK module unpacks GlassFish, copies the API and Conatia bundles into its <code>modules</code> directory, adds
+<code>-Dfelix.fileinstall.noInitialDelay=true</code> to the domain, and runs every TCK test through the managed
+Arquillian adapter with <code>CONATIA_LLM_PROVIDER=tck</code>. GlassFish 9 needs JDK 21 or later.</p>
+
+<a class="conatia-back-to-top" href="#documentation"><i class="fa fa-arrow-up"></i> Back to top</a>
+      </div>
+    </main>
+
+<section class="conatia-community hidden-print">
+  <div class="container">
+    <div class="conatia-community-grid">
+      <div>
+        <h2><img src="../assets/images/conatia-logo.png" width="28" height="28" alt=""> Eclipse Conatia</h2>
+        <p>An open source project at the Eclipse Foundation, and an implementation of
+          <a href="https://jakarta.ee/specifications/agentic-ai/">Jakarta Agentic Artificial Intelligence</a>.</p>
+      </div>
+      <div>
+        <h3>Project</h3>
+        <ul>
+          <li><a href="../downloads/">Downloads</a></li>
+          <li><a href="../documentation/">Documentation</a></li>
+          <li><a href="../certifications/">Compatibility</a></li>
+          <li><a href="https://github.com/eclipse-ee4j/conatia/releases">Release notes</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>Get involved</h3>
+        <ul>
+          <li><a href="https://github.com/eclipse-ee4j/conatia"><i class="fa fa-github"></i> Source code</a></li>
+          <li><a href="https://github.com/eclipse-ee4j/conatia/issues"><i class="fa fa-bug"></i> Issue tracker</a></li>
+          <li><a href="https://github.com/jakartaee/agentic-ai"><i class="fa fa-file-text-o"></i> Specification</a></li>
+          <li><a href="https://projects.eclipse.org/projects/ee4j.conatia"><i class="fa fa-info-circle"></i> Project page</a></li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+    <p id="back-to-top">
+  <a class="visible-xs" href="#top">Back to the top</a>
+</p>
+<footer id="solstice-footer">
+  <div class="container">
+    <div class="row">
+      <section class="col-sm-6 hidden-print" id="footer-eclipse-foundation">
+        <h2 class="section-title">Eclipse Foundation</h2>
+        <ul class="nav">
+          <li><a href="https://www.eclipse.org/org/">About Us</a></li>
+          <li>
+            <a href="https://www.eclipse.org/org/foundation/contact.php">Contact Us</a>
+          </li>
+          <li><a href="https://www.eclipse.org/sponsor">Sponsor</a></li>
+          <li><a href="https://www.eclipse.org/membership">Members</a></li>
+          <li>
+            <a href="https://www.eclipse.org/org/documents/">Governance</a>
+          </li>
+          <li>
+            <a
+              href="https://www.eclipse.org/org/documents/Community_Code_of_Conduct.php">Code of Conduct</a
+            >
+          </li>
+          <li>
+            <a href="https://www.eclipse.org/artwork/">Logo and Artwork</a>
+          </li>
+          <li>
+            <a href="https://www.eclipse.org/org/foundation/directors.php">Board of Directors</a>
+          </li>
+          <li><a href="https://www.eclipse.org/careers/">Careers</a></li>
+        </ul>
+      </section>
+      <section class="col-sm-6 hidden-print" id="footer-legal">
+        <h2 class="section-title">Legal</h2>
+        <ul class="nav">
+          <li>
+            <a href="https://www.eclipse.org/legal/privacy.php">Privacy Policy</a>
+          </li>
+          <li>
+            <a href="https://www.eclipse.org/legal/termsofuse.php">Terms of Use</a>
+          </li>
+          <li>
+            <a href="https://www.eclipse.org/legal/copyright.php">Copyright Agent</a>
+          </li>
+          <li>
+            <a href="https://www.eclipse.org/legal/epl-2.0/">Eclipse Public License</a>
+          </li>
+          <li><a href="https://www.eclipse.org/legal/">Legal Resources</a></li>
+        </ul>
+      </section>
+      <section class="col-sm-6 hidden-print" id="footer-useful-links">
+        <h2 class="section-title">Useful Links</h2>
+        <ul class="nav">
+          <li><a href="https://bugs.eclipse.org/bugs/">Report a Bug</a></li>
+          <li><a href="//help.eclipse.org/">Documentation</a></li>
+          <li>
+            <a href="https://www.eclipse.org/contribute/">How to Contribute</a>
+          </li>
+          <li><a href="https://www.eclipse.org/mail/">Mailing Lists</a></li>
+          <li><a href="https://www.eclipse.org/forums/">Forums</a></li>
+          <li><a href="//marketplace.eclipse.org">Marketplace</a></li>
+        </ul>
+      </section>
+      <section class="col-sm-6 hidden-print" id="footer-other">
+        <h2 class="section-title">Other</h2>
+        <ul class="nav">
+          <li><a href="https://www.eclipse.org/ide/">IDE and Tools</a></li>
+          <li><a href="https://www.eclipse.org/projects">Projects</a></li>
+          <li>
+            <a href="https://www.eclipse.org/org/workinggroups/">Working Groups</a>
+          </li>
+          <li>
+            <a href="https://www.eclipse.org/org/research/">Research@Eclipse</a>
+          </li>
+          <li>
+            <a href="https://www.eclipse.org/security/">Report a Vulnerability</a>
+          </li>
+          <li><a href="https://status.eclipse.org">Service Status</a></li>
+        </ul>
+      </section>
+      <div class="col-sm-24 margin-top-20">
+        <div class="row">
+          <div id="copyright" class="col-md-16">
+            <p id="copyright-text">
+              Copyright © Eclipse Foundation. All Rights Reserved.
+            </p>
+          </div>
+          <div class="col-md-8 social-media">
+            <ul class="list-inline">
+              <li>
+                <a class="social-media-link fa-stack fa-lg"
+                  href="https://twitter.com/EclipseFdn">
+                  <i class="fa fa-circle-thin fa-stack-2x"></i>
+                  <i class="fa fa-twitter fa-stack-1x"></i>
+                  <span class="sr-only">Twitter account</span>
+                </a>
+              </li>
+              <li>
+                <a class="social-media-link fa-stack fa-lg"
+                  href="https://www.facebook.com/eclipse.org">
+                  <i class="fa fa-circle-thin fa-stack-2x"></i>
+                  <i class="fa fa-facebook fa-stack-1x"></i>
+                  <span class="sr-only">Facebook account</span>
+                </a>
+              </li>
+              <li>
+                <a class="social-media-link fa-stack fa-lg"
+                  href="https://www.youtube.com/user/EclipseFdn">
+                  <i class="fa fa-circle-thin fa-stack-2x"></i>
+                  <i class="fa fa-youtube fa-stack-1x"></i>
+                  <span class="sr-only">Youtube account</span>
+                </a>
+              </li>
+              <li>
+                <a class="social-media-link fa-stack fa-lg"
+                  href="https://www.linkedin.com/company/eclipse-foundation">
+                  <i class="fa fa-circle-thin fa-stack-2x"></i>
+                  <i class="fa fa-linkedin fa-stack-1x"></i>
+                  <span class="sr-only">Linkedin account</span>
+                </a>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+      <a href="#" class="scrollup" style="bottom: 100px; display: inline">
+        Back to the top
+      </a>
+    </div>
+  </div>
+</footer>
+<!-- Placed at the end of the document so the pages load faster -->
+<script src="https://www.eclipse.org/eclipse.org-common/themes/solstice/public/javascript/main.min.js?var=1.3"></script>
+
+  </body>
+</html>
