@@ -3,7 +3,10 @@
 The layout follows the Eclipse Krazo website (https://eclipse-ee4j.github.io/krazo/). The site is published as plain
 static files, so the generated pages are committed together with this script. Run it from anywhere:
 
-    python3 _build/build.py
+    python3 .github/site/build.py
+
+The script lives in .github/ because eclipse.dev publishes the whole main branch but refuses every path that
+starts with .git, so neither the script nor the Eclipse partials next to it are served as part of the website.
 
 It writes index.html, downloads/index.html, documentation/index.html and certifications/index.html in the root of
 the repository. It only needs the Python standard library.
@@ -13,7 +16,7 @@ import os
 import re
 
 HERE = os.path.dirname(os.path.abspath(__file__))
-OUT = os.path.dirname(HERE)
+OUT = os.path.dirname(os.path.dirname(HERE))
 
 
 def partial(name):
